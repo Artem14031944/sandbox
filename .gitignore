@@ -1,0 +1,23 @@
+# Unreal Engine - папки, которые не должны коммититься
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Файлы конфигурации IDE и UE
+*.sln
+*.suo
+*.user
+*.userprefs
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.code-workspace
+compile_commands.json
+*.uproject.user
+
+# OS файлы
+.DS_Store
+Thumbs.db
+desktop.ini
