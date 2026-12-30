@@ -15,7 +15,10 @@ ABaseGeometryActor::ABaseGeometryActor()
 void ABaseGeometryActor::BeginPlay()
 {
 	Super::BeginPlay();
-	
+
+	UE_LOG(LogTemp, Display, TEXT("Hello Unreal"));
+	UE_LOG(LogTemp, Warning, TEXT("Hello Unreal"));
+	UE_LOG(LogTemp, Error, TEXT("Hello Unreal"));
 }
 
 // Called every frame
@@ -24,4 +27,3 @@ void ABaseGeometryActor::Tick(float DeltaTime)
 	Super::Tick(DeltaTime);
 
 }
-
