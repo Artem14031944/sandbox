@@ -5,6 +5,15 @@ CompileFlags:
     - -fno-strict-vtable-pointers
     - -DPLATFORM_LINUX=1
     - -DPLATFORM_UNIX=1
+    - -DUE_BUILD_DEVELOPMENT=1
+    - -DUE_BUILD_DEBUG=0
+    - -DUE_BUILD_TEST=0
+    - -DUE_BUILD_SHIPPING=0
+    - -DWITH_EDITOR=1
+    - -DWITH_EDITORONLY_DATA=1
+    - -DUE_GAME=0
+    - -DUE_EDITOR=1
+    - -DIS_PROGRAM=0
     - -DMYPROJECT_API=
     - -DMYPROJECTEDITOR_API=
     - -I/home/mark/UnrealProjects/myProject/Source
@@ -21,22 +30,24 @@ CompileFlags:
     - -I/home/mark/Документы/programming/study/practice/unreal/unreal/Linux_Unreal_Engine_5.9.0/Engine/Source/Runtime/UMG/Public
     - -I/home/mark/Документы/programming/study/practice/unreal/unreal/Linux_Unreal_Engine_5.9.0/Engine/Source/Runtime/UMG/Classes
     - -I/home/mark/Документы/programming/study/practice/unreal/unreal/Linux_Unreal_Engine_5.9.0/Engine/Source/Runtime/InputCore/Classes
-    - -I/home/mark/Документы/programming/study/practice/unreal/unreal/Linux_Unreal_Engine_5.9.0/Engine/Source/Runtime/AIModule/Public
-    - -I/home/mark/Документы/programming/study/practice/unreal/unreal/Linux_Unreal_Engine_5.9.0/Engine/Source/Runtime/NavigationSystem/Public
-    - -I/home/mark/Документы/programming/study/practice/unreal/unreal/Linux_Unreal_Engine_5.9.0/Engine/Source/Runtime/PhysicsCore/Public
-    - -I/home/mark/Документы/programming/study/practice/unreal/unreal/Linux_Unreal_Engine_5.9.0/Engine/Source/Runtime/Chaos/Public
+    - -I/home/mark/Документы/programming/study/practice/unreal/unreal/Linux_Unreal_Engine_5.9.0/Engine/Source/Runtime/InputCore/Public
     - -I/home/mark/Документы/programming/study/practice/unreal/unreal/Linux_Unreal_Engine_5.9.0/Engine/Source/Runtime/Json/Public
     - -I/home/mark/Документы/programming/study/practice/unreal/unreal/Linux_Unreal_Engine_5.9.0/Engine/Source/Runtime/UnrealEd/Public
     - -I/home/mark/Документы/programming/study/practice/unreal/unreal/Linux_Unreal_Engine_5.9.0/Engine/Source/Runtime/UnrealEd/Classes
+    - -I/home/mark/Документы/programming/study/practice/unreal/unreal/Linux_Unreal_Engine_5.9.0/Engine/Source/Runtime/AIModule/Public
+    - -I/home/mark/Документы/programming/study/practice/unreal/unreal/Linux_Unreal_Engine_5.9.0/Engine/Source/Runtime/AIModule/Classes
+    - -I/home/mark/Документы/programming/study/practice/unreal/unreal/Linux_Unreal_Engine_5.9.0/Engine/Source/Runtime/NavigationSystem/Public
+    - -I/home/mark/Документы/programming/study/practice/unreal/unreal/Linux_Unreal_Engine_5.9.0/Engine/Source/Runtime/PhysicsCore/Public
+    - -I/home/mark/Документы/programming/study/practice/unreal/unreal/Linux_Unreal_Engine_5.9.0/Engine/Source/Runtime/PhysicsCore/Classes
+    - -I/home/mark/Документы/programming/study/practice/unreal/unreal/Linux_Unreal_Engine_5.9.0/Engine/Source/Runtime/Chaos/Public
   Remove:
     - -Werror
     - -Werror=*
     - -Wall
     - -Wextra
     - -Wpedantic
-    - -fno-exceptions
-    - -fno-rtti
-    - -fvisibility=hidden
+    - -Wrange-loop-construct
+    - -Wdeprecated-declarations
 
 Diagnostics:
   UnusedIncludes: None
@@ -45,11 +56,12 @@ Diagnostics:
     - incomplete-type
     - typecheck-decl-incomplete-type
     - typecheck-undeclared-identifier
+    - undeclared-identifier
+    - undeclared_var_use
     - overload-ambiguous
     - member-access
     - no-member
-    - undefined-identifier
-    - undeclared-identifier
+    - pp_hash_error
 
 Index:
   Background: Skip
