@@ -7,11 +7,11 @@ CompileFlags:
     - -DPLATFORM_UNIX=1
     - -DMYPROJECT_API=
     - -DMYPROJECTEDITOR_API=
-    - -I/home/mark/UnrealProjects/MyProject/Source
-    - -I/home/mark/UnrealProjects/MyProject/Source/MyProject
-    - -I/home/mark/UnrealProjects/MyProject/Source/MyProject/Public
-    - -I/home/mark/UnrealProjects/MyProject/Source/MyProject/Private
-    - -I/home/mark/UnrealProjects/MyProject/Intermediate/Build/Linux/x64/UnrealEditor/Development/MyProject
+    - -I/home/mark/UnrealProjects/myProject/Source
+    - -I/home/mark/UnrealProjects/myProject/Source/myProject
+    - -I/home/mark/UnrealProjects/myProject/Source/myProject/Public
+    - -I/home/mark/UnrealProjects/myProject/Source/myProject/Private
+    - -I/home/mark/UnrealProjects/myProject/Intermediate/Build/Linux/x64/UnrealEditor/Development/myProject
     - -I/home/mark/Документы/programming/study/practice/unreal/unreal/Linux_Unreal_Engine_5.9.0/Engine/Source/Runtime/Core/Public
     - -I/home/mark/Документы/programming/study/practice/unreal/unreal/Linux_Unreal_Engine_5.9.0/Engine/Source/Runtime/CoreUObject/Public
     - -I/home/mark/Документы/programming/study/practice/unreal/unreal/Linux_Unreal_Engine_5.9.0/Engine/Source/Runtime/Engine/Classes
@@ -50,68 +50,6 @@ Diagnostics:
     - no-member
     - undefined-identifier
     - undeclared-identifier
-    - expected-unqualified-id
-    - expected-namespace-name
-    - expected-class-name
-    - expected-type
-    - expected-expression
-    - expected-statement
-    - expected-declaration
-    - expected-semicolon
-    - expected-identifier
-    - expected-literal
-    - expected-lbrace
-    - expected-rbrace
-    - expected-rparen
-    - expected-rsquare
-    - expected-comma
-    - expected-colon
-    - expected-qualifier
-    - expected-type-specifier
-    - expected-variable
-    - expected-function
-    - expected-struct
-    - expected-union
-    - expected-enum
-    - expected-typedef
-    - expected-constexpr
-    - expected-inline
-    - expected-virtual
-    - expected-explicit
-    - expected-friend
-    - expected-typename
-    - expected-template
-    - expected-using
-    - expected-namespace
-    - expected-class
-    - expected-struct
-    - expected-union
-    - expected-enum
-    - expected-typedef
-    - expected-constexpr
-    - expected-inline
-    - expected-virtual
-    - expected-explicit
-    - expected-friend
-    - expected-typename
-    - expected-template
-    - expected-using
-    - expected-namespace
-    - expected-class
-    - expected-struct
-    - expected-union
-    - expected-enum
-    - expected-typedef
-    - expected-constexpr
-    - expected-inline
-    - expected-virtual
-    - expected-explicit
-    - expected-friend
-    - expected-typename
-    - expected-template
-    - expected-using
-    - expected-namespace
-    - expected-class
 
 Index:
   Background: Skip
